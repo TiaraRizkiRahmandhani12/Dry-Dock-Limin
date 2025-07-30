@@ -3,10 +3,10 @@
     <div
       class="flex h-full w-full flex-col gap-5 overflow-y-auto rounded-md border bg-card pb-5 scrollbar-thin scrollbar-thumb-input scrollbar-thumb-rounded-md"
     >
-      <SidebarItem :links="menu" />
+      <SidebarItem :links="menu" @menu-click="$emit('menu-click', $event)" />
 
       <div class="mt-auto">
-        <SidebarItem :links="bottomMenu" />
+        <SidebarItem :links="bottomMenu" @menu-click="$emit('menu-click', $event)" />
       </div>
     </div>
   </aside>
@@ -33,53 +33,21 @@
       icon: "heroicons:home",
     },
     {
-      title: "Customers",
+      title: "Spesifications Group",
       icon: "heroicons:user-group",
-      items: [
-        { title: "List" },
-        { title: "Create" },
-        { title: "Edit" },
-        { title: "Delete" },
-        { title: "Details" },
-      ],
     },
+
     {
-      title: "Orders",
+      title: "Work Order Master",
       icon: "heroicons:shopping-cart",
-      items: [
-        { title: "List" },
-        { title: "Create" },
-        { title: "Edit" },
-        { title: "Delete" },
-        { title: "Details" },
-      ],
     },
     {
-      title: "Products",
+      title: "Checklist",
       icon: "heroicons:cube",
-      items: [
-        { title: "List" },
-        { title: "Create" },
-        { title: "Edit" },
-        { title: "Delete" },
-        { title: "Details" },
-      ],
     },
     {
-      title: "Staff",
+      title: "Dry Docks",
       icon: "heroicons:user",
-      items: [
-        { title: "List" },
-        { title: "Create" },
-        { title: "Edit" },
-        { title: "Delete" },
-        { title: "Details" },
-      ],
-    },
-    {
-      title: "Analytics",
-      icon: "heroicons:chart-pie",
-      items: [{ title: "Overview" }, { title: "Statistics" }, { title: "Trends" }],
     },
   ];
 </script>

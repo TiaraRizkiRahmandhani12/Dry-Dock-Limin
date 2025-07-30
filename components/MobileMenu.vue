@@ -1,10 +1,10 @@
 <template>
   <div>
-    <!-- Used to animate the entire thing -->
+
     <HTransitionRoot appear :show="isOpen" as="div">
-      <!-- Parent dialog  -->
+      
       <HDialog as="div" @close="isOpen = false" class="fixed inset-0 z-50 flex justify-start">
-        <!-- Transition for overlay/backdrop -->
+
         <HTransitionChild
           as="div"
           enter="duration-300 ease-out"
@@ -14,7 +14,7 @@
           leave-from="opacity-100"
           leave-to="opacity-0"
         >
-          <!-- The actual backdrop -->
+
           <div class="fixed inset-0 bg-black/25 backdrop-blur" />
         </HTransitionChild>
 

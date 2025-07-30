@@ -1,8 +1,8 @@
 <template>
   <header class="sticky top-0 z-20 border-b bg-background/80 backdrop-blur">
-    <!-- Container of flex -->
+
     <div class="container flex h-16 items-center justify-between">
-      <!-- Logo and page title -->
+
       <div class="flex items-center gap-3">
         <button
           @click="isOpen = true"
@@ -12,17 +12,17 @@
           <span class="sr-only">Button used to open menu</span>
           <Icon name="heroicons:bars-2" />
         </button>
-        <!-- Logo -->
+
         <img
-          src="https://img.logoipsum.com/296.svg"
+          src="public/images/logo.svg"
           alt="Analytics logo"
           class="h-7 w-7 object-contain"
         />
-        <!-- Page title -->
-        <NuxtLink class="text-xl font-bold" to="/">Analytics</NuxtLink>
+
+        <NuxtLink class="text-xl font-bold" to="/">DRY DORK</NuxtLink>
       </div>
 
-      <!-- Right side of header -->
+
       <div class="flex items-center gap-5">
         <button
           @click="toggleTheme"
@@ -31,7 +31,7 @@
           <Icon name="heroicons:sun" class="h-5 w-5" />
         </button>
 
-        <!-- Profile Dropdown menu -->
+
         <HMenu as="div" class="relative">
           <HMenuButton
             class="flex h-9 w-9 items-center justify-center overflow-hidden rounded-full border bg-background"
@@ -70,7 +70,7 @@
         </HMenu>
       </div>
     </div>
-    <!-- Mobile menu -->
+
     <MobileMenu v-model="isOpen" />
   </header>
 </template>
@@ -81,7 +81,7 @@
     mode.value = mode.value === "dark" ? "light" : "dark";
   };
 
-  // Items that will be displayed in menu
+
   const profileMenuOptions = [
     { title: "Profile" },
     { title: "Billing" },
@@ -92,6 +92,6 @@
     { title: "Logout" },
   ];
 
-  // Used to open/close menu
+
   const isOpen = ref(false);
 </script>

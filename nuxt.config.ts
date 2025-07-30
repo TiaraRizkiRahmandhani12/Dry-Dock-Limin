@@ -15,7 +15,7 @@ export default defineNuxtConfig({
 
   app: {
     head: {
-      title: "Analytics",
+      title: "DRY DORK",
       link: [
         // Favicon
         { rel: "icon", type: "image/x-icon", href: "/icon.svg" },
